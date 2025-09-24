@@ -1,0 +1,42 @@
+<html>
+    <head>
+        <title>signup</title>
+        <style>
+ form{
+    text-align:center;
+    font-size:20px;
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    COLOR:BLACK;
+    box-shadow: 2px 2px 10px transparent;
+ }
+ *{
+    background-color:antiquewhite;
+    margin:10px;
+ }
+ form:hover{
+    BORDER:10px doted blue;
+    font-size:20px;
+    font-family:'Times New Roman', Times, serif;
+    background:linear-gradient(to right,red,blue);border-radius: 20px;
+    box-shadow: 2px 2px 10px red;
+    color:white;
+ }
+        </style>
+    </head>
+    <body>
+       <form>
+        FULL NAME:<input type="text" name="name" placeholder="enter your first name " required PATTERN="[a-z A-Z]{3, }"><br><br>
+        SURE NAME:<INPUT type="text" name="name" placeholder="enter your sure name" required pattern="[a-z A-Z]{3, }"><br><br>
+            DATE OF BIRTH:<input type="date" value="date"><br><br>
+            EMAIL ID:<input type="text" value="email" placeholder="enter your email" required pattern="[a-z A-Z 0-9 $%&#! ]{3, }[@][a-z A-Z]{3,6}[.][a-z A-Z]{2,3}">
+            <br>
+            (or)
+            <br>
+            PHONE NUMBER:<input type="tel" placeholder="enter your mobile number" required pattern="[+]91[6-9][0-9]{9}"><br><br>
+     PASSWORD: <INPUT type="text" placeholder="enter your password" required pattern="[A-Z 0-9][A-Z a-z 0-9 @$%&! ]{5, }"><br><br>
+               <input type="text" placeholder="re-enter your password"  required pattern="[A-Z 0-9][A-Z a-z 0-9 @$%&! ]{5, }"><br>
+        SHOW <input type="checkbox"><br><br>
+        <input type="submit" name="submit">
+       </form>
+    </body>
+</html>

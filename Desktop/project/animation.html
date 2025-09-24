@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main {
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .card {
+            background-color: black;
+            color: white;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            padding: 20px;
+            position: relative;
+            border-radius: 10px;
+        }
+
+        @property --angle {
+            syntax: "<angle>";
+            initial-value: 10deg;
+            inherits: false;
+        }
+
+        .card::after,
+        .card::before {
+            content: " ";
+            position: absolute;
+            width: 100%;
+            background-image: conic-gradient(from var(--angle),#4285F4,#DB4437, #F4B400,#0F9D58,#4285F4);
+            height: 100%;
+            z-index: -1;
+            top: 50%;
+            left: 50%;
+            translate: -50% -50%;
+            padding: 5px;
+            border-radius: 10px;
+            animation: 3s spin linear infinite;
+        }
+
+        .card::before {
+            filter: blur(10px);
+            opacity: 0.5;
+        }
+
+        @keyframes spin {
+            from {
+                --angle: 0deg;
+            }
+
+            to {
+                --angle: 360deg;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main">
+        <div class="card">
+            <h1>products</h1>
+            <ul>
+                <li>apple</li>
+                <li>orange</li>
+                <li>grape</li>
+            </ul>
+        </div>
+    </div>
+</body>
+
+</html>

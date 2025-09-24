@@ -1,0 +1,112 @@
+<html>
+    <head>
+        <title>
+            login 
+        </title>
+        <style>
+            h1{
+                padding-bottom:20px;
+                text-align:center;
+            }
+            .block{
+                display:grid;
+                grid-template-columns:1fr 1fr;
+                text-align:center;
+               margin-left:300px;
+               margin-right:300px;
+                align-items:center;
+                border:2px solid black;
+                width:600px;
+        
+            }
+            .left{
+                width:250px;
+                font-size:20px;
+                font-family:'Times New Roman', Times, serif;
+                font-weight:300;
+                font-style: italic;
+                border-right: 2px solid black;
+                padding-left: 30px;
+                background-color:#2addabbb;
+                height:400px;
+            padding-top:30px;
+
+              
+               
+            }
+            .left input{
+                display:grid;
+                grid-template-columns: 1fr;
+                width:230px;
+                margin-bottom: 40px;
+                line-height:30px;
+                font-size:15px;
+                font-style:italic;
+                font-family:sans-serif;
+                border-radius: 25px;
+              border-color:white;
+                background-color:#f0e9e7bb;
+                background:transparent;
+             border-top:transparent;
+             border-left:transparent;
+             border-right:transparent;
+                
+               
+            }
+            .right{
+                width:290px;
+                font-size:20px;
+                font-family:'Times New Roman', Times, serif;
+                font-weight:300;
+                font-style: italic;
+                padding-left: 30px;
+                background-color:#a96a9ebb;
+                height:400px;
+            padding-top:30px;
+            text-align:center;
+            h1{
+                padding-top:90px;
+            }
+            
+            }
+             a{
+                text-decoration:none;
+                color:black;
+                padding-left:40px;
+
+             }
+             button{ 
+                margin-top:20px;
+                width:70px;
+                line-height:24px;
+                margin-right:40px;
+                border-radius: 50px;
+                background:linear-gradient(to right, rgb(212, 126, 168),rgb(100, 52, 233));
+              cursor: pointer;
+              color:white;
+            }
+            button:active{
+             transform: scale(0.90);
+            }
+            
+        </style>
+    </head>
+    <body>
+<div class="container">
+    <div class="block">
+        <div class="left">
+            <form action="#">
+                <h1> Login</h1>
+                <input type="email" placeholder="Email" name="email" required pattern="[A-Z][a-z A-Z 0-9 %&# ]{5, }[@][a-z A-Z]{5,8}[.][a-z A-Z]{2,3}">
+                <input type="password" placeholder="Password" name="pass" required>
+                <a href="#">Forget your password?</a>
+               <button>login</button>
+            </form>
+        </div>
+        <div class="right">
+                        <h1> Wellcome!</h1>
+                        <p> To keep connected with us plese login with your personal info </p>
+    </div>
+</div>
+    </body>
+</html>

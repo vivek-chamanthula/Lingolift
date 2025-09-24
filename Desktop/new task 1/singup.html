@@ -1,0 +1,44 @@
+<html>
+    <head>
+        <title>
+        SING UP
+        </title>
+        <style>
+            *{
+                margin:opx;
+            }
+            body{
+                background-color:rgb(237, 230, 220);
+            }
+div{
+    text-align: center;
+    margin-top:30px;
+    font-size:15px;
+    font-family: 'Times New Roman', Times, serif;
+    border-radius: 50px;
+}
+div:hover{
+    background: linear-gradient(to right, rgb(231, 100, 163),rgb(231, 124, 17));
+    COLOR:WHITE;
+    MARGIN-LEFT:500PX;
+    MARGIN-RIGHT:500PX;
+}
+        </style>
+    </head>
+   <body>
+    <div>
+        <form>
+         YOUR NAME:<INPUT type="text" placeholder="enter your name " required pattern="[a-z A-Z]{3, }"><BR><BR>
+            SURE NAME:<input type="text" placeholder="enter your sure name " required pattern="[a-z A-Z]{2,}"><br>,<br>
+            DATE OF BIRTH: <INPUT type="date" value="date of birth" required ><br><br>
+     EMAIL ID:<input type="text" placeholder="enteer your email id" required pattern="[A-Z a-z 0-9 $&! ]{5,}[@][a-z A-Z]{5,8}[.][A-Z a-z]{2,3}"><br>
+     (or)<br>
+        MOBILE NO:<input type="tel" placeholder=" enter your mobile number" pattern="[+]91[6-9][0-9]{9}"><BR><br>
+       CREATE A PASSWORD:<input type="text" placeholder="enter your password" pattern="[0-9 a-zA-Z]{8, }"><BR><br>
+        RE-ENTER PASSWORD:<input type="text" placeholder="re-enter your password" pattern="[0-9 a-zA-Z]{8, }"><BR><br>
+    <input type="checkbox"  value="name">SHOW PASSWORD<BR><br>
+        <input type="submit" value="SING UP">
+        </form>
+    </div>
+   </body>
+</html>

@@ -1,0 +1,608 @@
+<html>
+
+<head>
+    <title>
+        english knowledge
+    </title>
+    <script src="https://kit.fontawesome.com/d4c2aa09f4.js" crossorigin="anonymous"></script>
+    
+    <style>
+        * {
+            margin: 0px;
+            background-color: #B0C4DE;
+        }
+
+
+
+        .head {
+            display:flex;
+            justify-content:space-around;
+            align-items: center;
+            text-align:center;
+            background-color: #003366;
+            padding-bottom: 20px;
+            padding-top: 10px;
+        color:white;
+            position: sticky;
+            top: 10px;
+            box-shadow: 2px 1px 10px rgb(186, 123, 123);
+        }
+        header {
+            position: sticky;
+            top: 0px;
+            z-index: 2;
+        }
+        .head img {
+            border-radius: 50px;
+            cursor: pointer;
+            margin-right: 90px;
+            background: transparent;
+        }
+  #search{
+    width:20px;
+    position:relative;
+      right:540px;
+      margin-top:20px;
+      color:black;
+  }
+ #bell{
+     margin-top:20px;
+  }
+        .head input {
+            width: 500px;
+            margin-top: 10px;
+            border-radius: 50px;
+            margin-right: 30px;
+            height:30px;
+            BACKGROUND-COLOR:WHITE;
+            padding-left:25px;
+            margin-left:350px;
+        }
+        .head a {
+            text-decoration: none;
+            color:white;
+            margin-left: 0px;
+            border: 2px solid transparent;
+            border-radius: 30px;
+            text-align: center;
+            padding-left: 20px;
+            padding-right: 20px;
+            padding-top: 10px;
+            padding-bottom: 10px;
+            background: transparent;
+        }
+        #log:hover{
+            background-color: black;
+            color: white;
+            box-shadow: 1px 1px 5px red;
+            filter: brightness(1);
+            transform:scale(0.90);
+            transition:0.30s ease-in-out;
+        }
+        #sign:hover{
+            background-color: black;
+            color: white;
+            box-shadow: 1px 1px 5px red;
+            filter: brightness(1);
+            transform:scale(0.90);
+            transition:0.30s ease-in-out;
+        }
+        .head a img {
+            margin-right: 35px;
+            text-align: center;
+        }
+
+
+
+
+
+        NAV {
+            display: flex;
+            justify-content: space-evenly;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: 300;
+            font-style: italic;
+            margin-top: 30px;
+        }
+        nav a {
+            text-decoration: none;
+            color: black;
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-size: 15px;
+            border: 1px solid transparent;
+        }
+        nav a:hover {
+            background-color: black;
+            color: white;
+            box-shadow: 1px 1px 5px rgb(27, 217, 238);
+            filter: brightness(1);
+            font-size: 15px;
+            transform:scale(0.90);
+            transition:0.30s ease-in-out;
+        }
+
+
+
+
+
+
+        .container {
+            display: grid;
+            grid-template-columns: 1fr 3fr;
+            justify-content: space-evenly;
+            /* align-items: center; */
+            margin-top: 60px;
+        }
+
+
+
+
+        .CONTAINER .LEFT .first,.second,.third,  h1{
+            font-size:16px;
+            padding-bottom:30px;
+            padding-left:20px;
+            padding-top:30px;
+        }
+        .CONTAINER .LEFT .first,.second,.third, div{
+            margin-bottom:10px;
+        }
+        .CONTAINER .LEFT .first,.second,.third, a{
+            text-decoration:none;
+            color:black;
+            font-size:15px;
+            font-style:italic; 
+            padding:10px 20px;
+            border-radius:25px;
+        }
+        .CONTAINER .LEFT .first,.second,.third, i{
+            padding-right:10px;
+           margin-bottom:10px;
+          
+        }
+        hr{
+            color:red;
+        }
+
+
+
+        .left a:hover {
+    background-color:black;
+    color:white;
+    border-radius:25px;
+    box-shadow:0px 0px 5px red;
+    transform:scale(0.90);
+    transition:0.30s ease-in-out;
+   
+}  
+        .right-side img{
+            width:200px;
+            margin-left:20px;
+            border-radius:20px;
+        }
+        .right-side {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            justify-content: space-evenly;
+            align-items: center;
+            gap: 20px;  
+        }
+        .container .right {
+            border-left: 2px solid rgb(6, 6, 6);
+            padding-left: 40px;
+        }
+
+        .right-side iframe {
+            border-radius: 25px;
+            box-shadow:1px 1px 5px black;
+        }
+        .right-side div:hover{
+            transform:scale(0.90);
+            transition:0.10s ease-in-out;    
+        }
+
+
+
+
+
+        .foot a {
+            text-decoration: none;
+            font-size: 15px;
+            font-family: 'Times New Roman', Times, serif;
+            font-weight: 200;
+            font-style: italic;
+            color: black;
+            background: transparent;
+        }
+        .foot {
+            display: flex;
+            justify-content: space-evenly;
+            align-items: center;
+            text-align: justify;
+            margin-top: 50px;
+            margin-bottom: 30px;
+        }
+
+        .copy {
+            font-family: 'Times New Roman', Times, serif;
+            font-size: 15px;
+            font-weight: 300;
+            font-style: italic;
+            text-align: center;
+            padding-bottom:20px;
+        }
+        footer,
+        .copy,
+        .foot {
+            background-color: rgb(174, 199, 211);
+            padding-top: 10px;
+            margin-top:18px;
+        }
+        i{
+            background-color: transparent;
+            font-size: 18px;
+        }
+ 
+
+
+        @media (max-width:575px) {
+            .right-side {
+            display: grid;
+            grid-template-columns: 1fr ;
+            justify-content: space-evenly;
+            align-items: center;
+            gap: 20px;}
+        }
+        @media (min-width:576px) {
+            .right-side {
+            display: grid;
+            grid-template-columns: 1fr ;
+            justify-content: space-evenly;
+            align-items: center;
+            gap: 20px;}
+        }
+        @media (min-width:768px) {
+            .right-side {
+            display: grid;
+            grid-template-columns: 1fr 1fr ;
+            justify-content: space-evenly;
+            align-items: center;
+            gap: 20px;}
+        }
+        @media (min-width:992px) {
+            .right-side {
+            display: grid;
+            grid-template-columns: 1fr 1fr ;
+            justify-content: space-evenly;
+            align-items: center;
+            gap: 20px;}
+        }
+        @media (min-width:1200px) {
+            .right-side {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            justify-content: space-evenly;
+            align-items: center;
+            gap: 20px;}
+        }
+        @media (min-width:1400px) {
+            .right-side {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr 1fr;
+            justify-content: space-evenly;
+            align-items: center;
+            gap: 20px;}
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="head">
+            <a href="index.html"><img src="images/ek.png" alt=" logo of the website" width="70px" ; id="image"></a>
+            <input type="search" placeholder="search"><i class="fa-solid fa-search" id="search"></i>
+            <a href="login.html" id="log">LOGIN</a>
+            <a href="signup.html" id="sign">SIGNUP</a>
+            <a href=""><i class="fa-solid fa-bell" id="bell"></i></a>
+            <a href="setting.html"><img
+                    src="https://wishes143.com/wp-content/uploads/2024/02/Krishna-Radha-baby-pics-hd-.jpeg"
+                    alt="image bof radha krishna" width="40px"></a>
+        </div>
+    </header>
+    <nav>
+        <a href="parts.html">PARTS OF SPEACH</a>
+        <A HREF="sentence.html">SENTENCE TYPES</A>
+        <a href="tenses.html">TENSES</a>
+        <A HREF="active-passive.html">ACTIVES & PASSIVE VOICE</A>
+        <A HREF="direct-inderect.html">DIRECT & INDIRECT SPEACH</A>
+
+    </nav>
+    <main>
+        <div class="container">
+            <div class="left">
+                <div class="first">
+<h1>
+ENGLISH KNOWLEDGE
+</h1>
+<div id="home">
+    <i class="fa-solid fa-house"></i><a href="index.html">Home</a>
+</div>
+<div>
+    <i class="fa-solid fa-circle-play"></i><a href="shorts.html">SHORTS</a>
+</div>
+<div>
+    <i class="fa-solid fa-handshake"></i><a href="subscription.html">SUBSCRIPTIONS</a>
+</div>
+                </div>
+                <hr>
+                <div class="second">
+                    <h1>
+                    YOU
+                    </h1>
+                    <div>
+                        <i class="fa-solid fa-clock-rotate-left"></i><a href="history.html">HISTORY</a>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-thumbs-up"></i><a href="liked.html">LIKED VIDEOS</a>
+                    </div>
+                </div>
+                <hr>
+                <DIV CLASS="THIRD">
+                    <H1>
+                        MORE FROM ENGLISH KNOWLEDGE
+                    </H1>
+                    <div>
+                        <i class="fa-solid fa-arrows-left-right"></i><a href="bigenars.html">BIGENAR</a>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-arrows-down-to-line"></i><a href="level-2.html">LEVEL-02</a>            
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-arrow-up-wide-short"></i><a href="level-3.html">LEVEL-03</a>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-award"></i><a href="advance.html">ADVANCE</a>
+                    </div>
+                    <div>
+                        <i class="fa-solid fa-crown"></i><a href="premium.html">PRIMIUM</a>
+                    </div>         
+                </DIV>
+            </div>
+            <div class="right">
+                <div class="right-side">
+                    <div>
+                        <img src="images/Screenshot 2025-03-31 183708.png" alt="image of chanel name ">
+                        <br>
+                        <iframe width="250px" height="200px"
+                            src="https://www.youtube.com/embed/fo46yFWIJzU?si=FFfPJovuwr6l-wSs"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div>
+                        <img src="images/Screenshot 2025-03-31 180303.png" alt="image of chanal name ">
+                        <br>
+                        <iframe width="250px" height="200px"
+                            src="https://www.youtube.com/embed/nXQkFacZvS4?si=THyBJup20RFP8cer"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div>
+                        <img src="images/Screenshot 2025-03-31 173706.png" alt="image of chanal logo ">
+                        <br>
+                        <iframe width="250px" height="200px"
+                            src="https://www.youtube.com/embed/L8O64FlZzk8?si=yH_6FGAbCBHfuq-y"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div>
+                        <img src="images/Screenshot 2025-03-31 184636.png" alt="image of chanal name ">
+                        <br>
+                        <iframe width="250px" height="200px"
+                            src="https://www.youtube.com/embed/F6CPVi0w0ok?si=5w_XF3gb-xFvYEUd"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div>
+                        <img src="images/Screenshot 2025-03-31 174426.png" alt="image of chanal name ">
+                        <br>
+                        <iframe width="250px" height="200px"
+                            src="https://www.youtube.com/embed/bUMDmwH8YAw?si=BXr6yxg3BBoRfyed"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div>
+                        <img src="images/Screenshot 2025-03-31 183708.png" alt="image of chanel name ">
+                        <br>
+                        <iframe width="250px" height="200px"
+                            src="https://www.youtube.com/embed/UrCJWWij2uk?si=4-jSGd-M-jkjUAgf"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div>
+                        <img src="images/Screenshot 2025-03-31 180303.png" alt="image of chanal name ">
+                        <br>
+                        <iframe width="250px" height="200px"
+                            src="https://www.youtube.com/embed/vNPajJ49hWE?si=2q0G7VkdiVNKsVjB"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div>
+                        <img src="images/Screenshot 2025-03-31 173459.png" alt="image of chanal name ">
+                        <br>
+                        <iframe width="250px" height="200px"
+                            src="https://www.youtube.com/embed/4VtofoE99yQ?si=_el5Q4aLWfKPnMzo"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div>
+                        <img src="images/Screenshot 2025-03-31 174426.png" alt="image of chanal name ">
+                        <br>
+                        <iframe width="250px" height="200px"
+                            src="https://www.youtube.com/embed/6Mwv4c0KZFU?si=Rozd4nvjnXHK-gKo"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div>
+                        <img src="images/Screenshot 2025-03-31 173706.png" alt="image of chanal logo ">
+                        <br>
+                        <iframe width="250px" height="200px"
+                            src="https://www.youtube.com/embed/6tUEvAJFhcA?si=NU5ftKuXeu_gDBd0"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div>
+                        <img src="images/Screenshot 2025-03-31 183708.png" alt="image of chanel name ">
+                        <br>
+                        <iframe width="250px" height="200px"
+                            src="https://www.youtube.com/embed/YrrvjQGkgNw?si=mpysJ0cP-NmSW9fP"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div>
+                        <img src="images/Screenshot 2025-03-31 153540.png" alt="image of chanel name ">
+                        <br>
+                        <iframe width="250px" height="200px"
+                            src="https://www.youtube.com/embed/oMSZsgQD8gc?si=RsBiQLTKaZ-2Witt"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div>
+                        <img src="images/Screenshot 2025-03-31 173459.png" alt="image of chanal name ">
+                        <br>
+                        <iframe width="250px" height="200px"
+                            src="https://www.youtube.com/embed/Xj1LrlxAffI?si=0zl3peL046KJ81Kw"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div>
+                        <img src="images/Screenshot 2025-03-31 173706.png" alt="image of chanal logo ">
+                        <br>
+                        <iframe width="250px" height="200px"
+                            src="https://www.youtube.com/embed/zGFwv8o9vwI?si=iSL_lHqn8w3FLaUN"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div>
+                        <img src="images/Screenshot 2025-03-31 174225.png" alt="image of chanal name ">
+                        <br>
+                        <iframe width="250px" height="200px"
+                            src="https://www.youtube.com/embed/e6ux4_LklXQ?si=RRnA576KoCW0_EpM"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div>
+                        <img src="images/Screenshot 2025-03-31 174426.png" alt="image of chanal name ">
+                        <br>
+                        <iframe width="250px" height="200px"
+                            src="https://www.youtube.com/embed/SIIKnAoOyaA?si=V151NfpiFnxnlaOc"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div>
+                        <img src="images/Screenshot 2025-03-31 153540.png" alt="image of chanel name ">
+                        <br>
+                        <iframe width="250px" height="200px"
+                            src="https://www.youtube.com/embed/AhEdcjthk-w?si=m6-w8erEGn5nP2lr"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div>
+                        <img src="images/Screenshot 2025-03-31 180303.png" alt="image of chanal name ">
+                        <br>
+                        <iframe width="250px" height="200px"
+                            src="https://www.youtube.com/embed/yML5gg26MUA?si=MeKFAC6c3SMBuErg"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div>
+                        <img src="images/Screenshot 2025-03-31 173706.png" alt="image of chanal logo ">
+                        <br>
+                        <iframe width="250px" height="200px"
+                            src="https://www.youtube.com/embed/ZnOasiwsnTU?si=b5oMfzGGfiz8VZoc"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div>
+                        <img src="images/Screenshot 2025-03-31 180528.png" alt="image of chanel name ">
+                        <br>
+                        <iframe width="250px" height="200px"
+                            src="https://www.youtube.com/embed/Z7jiJpW_-C0?si=EWwHjvjxIpMyVlc2"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div>
+                        <img src="images/Screenshot 2025-03-31 180303.png" alt="image of chanal name ">
+                        <br>
+                        <iframe width="250px" height="200px"
+                            src="https://www.youtube.com/embed/RQx1BCGlD6c?si=4vzCbXQ3wBkUAiU7"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div>
+                        <img src="images/Screenshot 2025-03-31 173706.png" alt="image of chanal logo ">
+                        <br>
+                        <iframe width="250px" height="200px"
+                            src="https://www.youtube.com/embed/wQV5eL1ID7A?si=2VQWZp_fKjcecxwi"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div>
+                        <img src="images/Screenshot 2025-03-31 174225.png" alt="image of chanal name ">
+                        <br>
+                        <iframe width="250px" height="200px"
+                            src="https://www.youtube.com/embed/IJgr_M_az80?si=_YrDHqJ8OZ-SIP4Q"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                    <div>
+                        <img src="images/Screenshot 2025-03-31 174426.png" alt="image of chanal name ">
+                        <br>
+                        <iframe width="250px" height="200px"
+                            src="https://www.youtube.com/embed/7ev_avmZ7D0?si=sbUvQc33baYYa1HE"
+                            title="YouTube video player" frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+    <footer>
+        <div class="foot">
+            <a href="about.html">ABOUT</a>
+            <a href="contact.html">CONTACT US</a>
+            <a href="help.html">HELP</a>
+            <a href="feed.html">SEND FEEDBACK</a>
+            <a href="terms.html">TERMS & PRIVACY</a>
+            <a href="safety.html">POLICY & SAFETY</a>
+        </div>
+        <DIV CLASS="COPY">
+            &copy; COPYRIGHT ENGLISH KNOWLEDGE.COM 2025
+        </DIV>
+    </footer>
+</body>
+
+</html>
